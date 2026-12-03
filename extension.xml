@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>PVR Update Social</name>
-        <version>@@@VERSION@@@</version>
+        <version>0.0.0.1</version>
+        <status>community</status>
         <copyright>Copyright 2010 Philippe VINCENT-ROYOL</copyright>
         <license>http://www.gnu.org/licenses/gpl-2.0.txt GNU GPLv2</license>
     </metadata>

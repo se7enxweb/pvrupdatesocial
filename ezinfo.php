@@ -12,7 +12,8 @@ class pvrupdatesocialInfo
     static function info()
     {
         return array( 'Name'      => '<a href="http://projects.ez.no/pvrupdatesocial" target="_blank"> pvrUpdateSocial </a>',
-                      'Version'   => '@@@VERSION@@@',
+                      'Version'   => '0.0.0.1',
+                      'Official status'   => 'Community Project',
                       'Copyright' => 'Copyright 2010 - '.date('Y').' Philippe Vincent-Royol',
                       'Author'   => '<a href="http://www.pheelit.fr" target="_blank">Philippe Vincent-Royol</a>'
                     );

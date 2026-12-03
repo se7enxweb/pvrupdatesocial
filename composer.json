@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/pvrupdatesocial",
+    "description": "Publish article automaticaly on Social Web Site via eZPublish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/pvrupdatesocial",
+    "authors": [
+        {
+            "name": "dspe",
+            "homepage": "https://github.com/dspe",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/pvrupdatesocial/issues",
+        "source": "https://github.com/se7enxweb/pvrupdatesocial"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "pvrupdatesocial",
+        "exponential-extension-name": "pvrupdatesocial",
+        "ezpublish-legacy-extension-name": "pvrupdatesocial"
+    }
+}
